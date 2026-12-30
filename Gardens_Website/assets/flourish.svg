@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="flourish-title flourish-desc">
+  <title id="flourish-title">Flourish quarterly gardening box illustration</title>
+  <desc id="flourish-desc">A sage-green watering can, a wooden seed tray with sprouting seedlings, seed packets and a bar of botanical soap tied with twine.</desc>
+  <rect width="400" height="300" fill="#e9ece3"/>
+  <rect x="14" y="14" width="372" height="272" fill="none" stroke="#c0c7b7" stroke-width="1"/>
+  <ellipse cx="202" cy="248" rx="134" ry="11" fill="#1d2f24" opacity="0.12"/>
+
+  <!-- Watering can -->
+  <g stroke="#1d2f24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Handle -->
+    <path d="M136 108c-38 2-52 38-36 74" fill="none" stroke="#1d2f24" stroke-width="6"/>
+    <path d="M136 108c-38 2-52 38-36 74" fill="none" stroke="#4f6d58" stroke-width="3"/>
+    <!-- Spout -->
+    <path d="M204 166l74-58 8 10-72 68Z" fill="#5e7c66"/>
+    <!-- Rose head -->
+    <path d="M276 102l16 20c8 2 14-4 14-12l-14-18c-8-2-14 2-16 10Z" fill="#b78a4b"/>
+    <circle cx="294" cy="108" r="1.3" fill="#1d2f24" stroke="none"/>
+    <circle cx="299" cy="113" r="1.3" fill="#1d2f24" stroke="none"/>
+    <circle cx="289" cy="102" r="1.3" fill="#1d2f24" stroke="none"/>
+    <!-- Body -->
+    <path d="M126 112h82l8 108h-98l8-108Z" fill="#46624e"/>
+    <path d="M136 116h18l-6 100h-16l4-100Z" fill="#6b8971" opacity="0.55" stroke="none"/>
+    <ellipse cx="167" cy="112" rx="41" ry="9" fill="#354d3c"/>
+    <!-- Decorative rim band -->
+    <path d="M122 144h90" stroke="#c89e5a" stroke-width="2.2"/>
+  </g>
+
+  <!-- Seed tray with sprouting seedlings in front-right -->
+  <g stroke="#1d2f24" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M178 214h148l-10 34H188l-10-34Z" fill="#c79e6e"/>
+    <rect x="172" y="204" width="160" height="12" rx="1.5" fill="#d3ae80"/>
+    <line x1="226" y1="216" x2="229" y2="248" stroke="#9e7446" stroke-width="1.2"/>
+    <line x1="278" y1="216" x2="275" y2="248" stroke="#9e7446" stroke-width="1.2"/>
+    <!-- Soil mounds -->
+    <path d="M188 204c8-6 26-6 34 0M234 204c8-6 26-6 34 0M282 204c8-6 26-6 34 0" fill="#4b3a2c"/>
+    <!-- Sprouts -->
+    <g stroke="#1d2f24" stroke-width="1.3" stroke-linecap="round">
+      <path d="M205 202v-22" fill="none"/>
+      <path d="M205 186c-10-1-16-8-16-16 9 1 16 7 16 16Z" fill="#6f906f"/>
+      <path d="M205 182c10-2 15-8 14-16-8 1-14 7-14 16Z" fill="#4f7253"/>
+
+      <path d="M251 202v-28" fill="none"/>
+      <path d="M251 180c-11-2-17-9-16-18 10 1 16 8 16 18Z" fill="#5e7f61"/>
+      <path d="M251 177c11-2 16-9 16-18-9 2-15 8-16 18Z" fill="#7c9c7a"/>
+
+      <path d="M299 202v-18" fill="none"/>
+      <path d="M299 189c-8-1-12-6-12-13 7 1 12 6 12 13Z" fill="#6f906f"/>
+      <path d="M299 187c8-1 13-6 13-13-7 1-12 6-13 13Z" fill="#4f7253"/>
+    </g>
+  </g>
+
+  <!-- Botanical soap bar tied with twine -->
+  <g stroke="#1d2f24" stroke-width="1.4" stroke-linejoin="round">
+    <rect x="74" y="210" width="76" height="38" rx="4" fill="#f3ead5"/>
+    <path d="M74 226h76M112 210v38" stroke="#8d5c24" stroke-width="1.8"/>
+    <circle cx="112" cy="226" r="4" fill="#8d5c24"/>
+    <rect x="86" y="218" width="20" height="16" rx="1" fill="#fcfaf4" stroke="#b9ad97" stroke-width="1"/>
+  </g>
+</svg>

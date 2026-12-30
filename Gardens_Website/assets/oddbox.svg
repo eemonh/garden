@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="oddbox-title oddbox-desc">
+  <title id="oddbox-title">Oddbox weekly vegetable box illustration</title>
+  <desc id="oddbox-desc">A slatted wooden crate holding heritage wonky carrots with leafy tops, a beetroot, a fennel bulb and a small packet of seeds.</desc>
+  <rect width="400" height="300" fill="#e5eadf"/>
+  <rect x="14" y="14" width="372" height="272" fill="none" stroke="#b6c1b0" stroke-width="1"/>
+  <ellipse cx="200" cy="248" rx="126" ry="12" fill="#1d2f24" opacity="0.12"/>
+
+  <!-- Leafy carrot tops & fennel fronds behind crate -->
+  <g stroke="#1d2f24" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 146c-12-28-20-52-18-76 14 20 20 46 22 76Z" fill="#506e56"/>
+    <path d="M140 144c-2-32 4-58 18-78 0 28-4 54-12 78Z" fill="#6f8d72"/>
+    <path d="M126 148c-22-18-38-34-48-54 22 10 38 26 52 50Z" fill="#466050"/>
+
+    <!-- Curved wonky carrots -->
+    <path d="M122 142c16-4 32 2 34 12-4 28-14 54-30 78-10-20-16-54-4-90Z" fill="#c9713b"/>
+    <path d="M129 162l14 2M126 180l12 2M130 198l8 1" stroke="#8a441e" stroke-width="1.2"/>
+
+    <path d="M158 150c12-4 26 4 28 14-12 26-28 46-46 66 2-24 8-54 18-80Z" fill="#d88a4a"/>
+    <path d="M160 166l11 3M153 184l9 2" stroke="#965625" stroke-width="1.2"/>
+
+    <!-- Beetroot + stems -->
+    <path d="M222 132c-4-28-14-48-26-66 18 12 30 34 34 66Z" fill="#4d6c54"/>
+    <path d="M234 134c6-28 18-48 34-62-8 20-16 40-26 62Z" fill="#6c8970"/>
+    <path d="M204 120c2 12 6 20 12 28" stroke="#8d3d4a" stroke-width="2.2" fill="none"/>
+    <path d="M232 108c-2 16-4 28-4 40" stroke="#8d3d4a" stroke-width="2.2" fill="none"/>
+    <ellipse cx="226" cy="158" rx="34" ry="29" fill="#8d3d4a"/>
+    <path d="M208 144c8-6 20-8 30-4" stroke="#b36572" stroke-width="2" fill="none"/>
+
+    <!-- Fennel bulb & feathery fronds -->
+    <path d="M276 128c8-20 20-34 38-42-8 16-18 32-30 46Z" fill="#6d8b6f"/>
+    <path d="M268 126c-4-18-10-32-22-44 16 8 24 22 30 42Z" fill="#84a083"/>
+    <path d="M254 176c2-24 14-44 30-44s28 20 30 44Z" fill="#eceade"/>
+    <path d="M274 136c-6 14-8 28-8 40M294 136c6 14 8 28 8 40" stroke="#7d9078" stroke-width="1.2" fill="none"/>
+
+    <!-- Folded seed note peeking out -->
+    <rect x="172" y="136" width="38" height="44" transform="rotate(-10 190 158)" fill="#f6f2e8"/>
+    <line x1="178" y1="150" x2="202" y2="146" stroke="#8d5c24" stroke-width="1.3"/>
+  </g>
+
+  <!-- Slatted wooden crate -->
+  <g stroke="#1d2f24" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="86" y="168" width="228" height="24" rx="1.5" fill="#c79e6e"/>
+    <rect x="86" y="196" width="228" height="24" rx="1.5" fill="#be9363"/>
+    <rect x="86" y="224" width="228" height="22" rx="1.5" fill="#b18555"/>
+    <!-- Vertical side battens -->
+    <rect x="96" y="166" width="16" height="82" fill="#a87b4a"/>
+    <rect x="288" y="166" width="16" height="82" fill="#a87b4a"/>
+    <!-- Subtle woodgrain lines -->
+    <line x1="124" y1="180" x2="274" y2="180" stroke="#8d6539" stroke-width="1" opacity="0.45"/>
+    <line x1="128" y1="208" x2="262" y2="208" stroke="#8d6539" stroke-width="1" opacity="0.45"/>
+    <!-- Label plaque -->
+    <rect x="158" y="192" width="84" height="32" rx="1.5" fill="#fcfaf4"/>
+    <text x="200" y="213" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#1d2f24" stroke="none" letter-spacing="0.8">ODDBOX</text>
+  </g>
+</svg>

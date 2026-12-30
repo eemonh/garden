@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gardens — Seasonal Gardening Boxes &amp; Practical Growing Advice</title>
+  <meta name="description" content="Thoughtful gardening boxes delivered across parts of Europe, Asia and New Zealand, paired with open gardens, monthly checklists and practical growing advice.">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner" id="header-inner">
+      <a class="site-brand" href="#top" aria-label="Gardens home">
+        <img class="brand-mark" src="assets/logo-mark.svg" alt="" width="28" height="28">
+        <span class="brand-name">Gardens</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <path d="M2.5 5h13M2.5 9h13M2.5 13h13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#boxes">Our boxes</a></li>
+          <li><a href="#explore">Explore</a></li>
+          <li><a href="#advice">Gardening advice</a></li>
+          <li><a href="#contact" class="nav-contact-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Europe &middot; Asia &middot; New Zealand</p>
+          <h1 id="hero-heading">Thoughtful boxes for every kind of garden.</h1>
+          <p class="hero-lead">
+            Seasonal seed kits, rescued produce and practical growing guides for beginners taking a first step and keen gardeners planning the next plot.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#boxes">Explore our boxes</a>
+            <a class="text-action" href="#contact" data-interest="Custom box">Ask about a custom box</a>
+          </div>
+          <dl class="hero-ledger" aria-label="At a glance">
+            <div>
+              <dt>Delivery rhythm</dt>
+              <dd>Weekly, quarterly or monthly</dd>
+            </div>
+            <div>
+              <dt>Growing support</dt>
+              <dd>Checklists, talks &amp; diaries</dd>
+            </div>
+            <div>
+              <dt>Box range</dt>
+              <dd>Oddbox, Flourish &amp; Cottage</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-plate">
+          <img
+            src="assets/hero-greenhouse.svg"
+            alt="Editorial botanical illustration showing an arched greenhouse window, a terracotta pot with rosemary and fern fronds, a folded seed packet and a wooden-handled trowel."
+            width="560"
+            height="460"
+            fetchpriority="high"
+          >
+          <figcaption>Plate 01 &mdash; Kitchen herbs, seed packet &amp; potting bench</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-boxes" id="boxes" tabindex="-1" aria-labelledby="boxes-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Three core boxes</p>
+            <h2 id="boxes-heading">Choose your growing rhythm</h2>
+          </div>
+          <p class="section-intro">
+            Compare what arrives in each parcel, how often it lands on the doorstep and which style of garden it suits best.
+          </p>
+        </div>
+
+        <div class="catalog-controls" role="search" aria-label="Filter gardening boxes">
+          <div class="search-field">
+            <label for="box-search" class="control-label">Search boxes by name, contents or frequency</label>
+            <div class="search-input-wrap">
+              <input
+                type="search"
+                id="box-search"
+                name="box-search"
+                placeholder="Try &ldquo;seeds&rdquo;, &ldquo;weekly&rdquo; or &ldquo;flourish&rdquo;"
+                autocomplete="off"
+                aria-controls="box-grid"
+              >
+              <button type="button" id="clear-search" class="clear-search-btn" hidden>Clear</button>
+            </div>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter by delivery frequency">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All boxes</button>
+            <button type="button" class="filter-chip" data-filter="weekly" aria-pressed="false">Weekly</button>
+            <button type="button" class="filter-chip" data-filter="quarterly" aria-pressed="false">Quarterly</button>
+            <button type="button" class="filter-chip" data-filter="monthly" aria-pressed="false">Monthly</button>
+          </div>
+
+          <p class="results-status" id="results-status" aria-live="polite" aria-atomic="true">
+            Showing 3 of 3 boxes.
+          </p>
+        </div>
+
+        <div class="box-grid" id="box-grid">
+          <article class="box-card" data-box="oddbox" data-frequency="weekly" data-keywords="oddbox weekly delivery wonky vegetables seeds blog kitchen produce">
+            <img
+              src="assets/oddbox.svg"
+              alt="Wooden crate filled with curved heritage carrots, beetroot, fennel bulb and a small seed note representing Oddbox."
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <hgroup>
+              <p class="box-eyebrow">Weekly delivery</p>
+              <h3>Oddbox</h3>
+            </hgroup>
+            <div class="box-content">
+              <p>Fresh rescued vegetables that look a little unusual, paired with seasonal sowing notes and seeds to grow your own.</p>
+              <dl class="box-specs">
+                <div>
+                  <dt>Inside the box</dt>
+                  <dd>Wonky vegetables, seeds and a blog</dd>
+                </div>
+                <div>
+                  <dt>Best for</dt>
+                  <dd>Home cooks and busy growers who want regular harvests</dd>
+                </div>
+              </dl>
+            </div>
+            <footer>
+              <a class="box-cta" href="#contact" data-interest="Oddbox">Enquire about Oddbox</a>
+            </footer>
+          </article>
+
+          <article class="box-card" data-box="flourish" data-frequency="quarterly" data-keywords="flourish four boxes a year quarterly seeds seed trays watering can soap tools kit">
+            <img
+              src="assets/flourish.svg"
+              alt="Sage-green watering can, cedar seed tray with young sprouts and a bar of botanical soap tied in twine representing Flourish."
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <hgroup>
+              <p class="box-eyebrow">Four boxes a year</p>
+              <h3>Flourish</h3>
+            </hgroup>
+            <div class="box-content">
+              <p>A considered seasonal parcel timed to the turning of the year, with sturdy essentials for starting seeds cleanly.</p>
+              <dl class="box-specs">
+                <div>
+                  <dt>Inside the box</dt>
+                  <dd>Seeds, seed trays, watering can and soap</dd>
+                </div>
+                <div>
+                  <dt>Best for</dt>
+                  <dd>Beginners, thoughtful gifts and corporate subscriptions</dd>
+                </div>
+              </dl>
+            </div>
+            <footer>
+              <a class="box-cta" href="#contact" data-interest="Flourish">Enquire about Flourish</a>
+            </footer>
+          </article>
+
+          <article class="box-card" data-box="cottage" data-frequency="monthly" data-keywords="cottage monthly box wild flower seeds wildflower fact cards twine pollinators borders">
+            <img
+              src="assets/cottage.svg"
+              alt="Wildflower bouquet of poppies, cornflowers and chamomile daisies tied with twine alongside botanical fact cards representing Cottage."
+              width="400"
+              height="300"
+              loading="lazy"
+            >
+            <hgroup>
+              <p class="box-eyebrow">Monthly box</p>
+              <h3>Cottage</h3>
+            </hgroup>
+            <div class="box-content">
+              <p>Pollinator-friendly blooms and practical field cards that build colour, scent and habitat across borders or containers.</p>
+              <dl class="box-specs">
+                <div>
+                  <dt>Inside the box</dt>
+                  <dd>Wild flower seeds, fact cards and twine</dd>
+                </div>
+                <div>
+                  <dt>Best for</dt>
+                  <dd>Flower growers, wildlife corners and weekend projects</dd>
+                </div>
+              </dl>
+            </div>
+            <footer>
+              <a class="box-cta" href="#contact" data-interest="Cottage">Enquire about Cottage</a>
+            </footer>
+          </article>
+        </div>
+
+        <div class="no-results" id="no-results" hidden>
+          <h3>No matching boxes found</h3>
+          <p>Nothing matched <strong id="no-results-term">your search</strong>. Try keywords like &ldquo;seeds&rdquo;, &ldquo;weekly&rdquo;, &ldquo;trays&rdquo; or &ldquo;wild flower&rdquo;.</p>
+          <button type="button" class="button button-secondary" id="reset-filters-btn">Show all boxes</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-explore" id="explore" tabindex="-1" aria-labelledby="explore-heading">
+      <div class="container explore-layout">
+        <div class="explore-intro">
+          <p class="eyebrow">Explore</p>
+          <h2 id="explore-heading">More than a parcel on the step</h2>
+          <p>
+            Every subscription sits alongside community activities designed to help you observe what thrives, compare notes and stay curious through the seasons.
+          </p>
+          <a class="text-action" href="#contact" data-interest="General enquiry">Ask about joining an activity</a>
+        </div>
+
+        <ol class="activity-ledger">
+          <li>
+            <span class="ledger-num" aria-hidden="true">01</span>
+            <div class="ledger-body">
+              <h3>Open gardens</h3>
+              <p>Seasonal visits to member plots and small community spaces across Europe, Asia and New Zealand, with informal Q&amp;A walks.</p>
+            </div>
+            <span class="ledger-meta">Spring &ndash; Autumn</span>
+          </li>
+          <li>
+            <span class="ledger-num" aria-hidden="true">02</span>
+            <div class="ledger-body">
+              <h3>Monthly checklists</h3>
+              <p>Short, printable lists covering what to sow, thin, prune and mulch without trying to do everything at once.</p>
+            </div>
+            <span class="ledger-meta">Monthly</span>
+          </li>
+          <li>
+            <span class="ledger-num" aria-hidden="true">03</span>
+            <div class="ledger-body">
+              <h3>Plant diaries</h3>
+              <p>Simple seasonal notes to track germination dates, rainfall, soil warmth and what earned a spot next year.</p>
+            </div>
+            <span class="ledger-meta">Ongoing</span>
+          </li>
+          <li>
+            <span class="ledger-num" aria-hidden="true">04</span>
+            <div class="ledger-body">
+              <h3>Photographic competitions</h3>
+              <p>Seasonal themes celebrating first seedlings, wonky harvests and balcony borders from growers of every experience level.</p>
+            </div>
+            <span class="ledger-meta">Quarterly</span>
+          </li>
+          <li>
+            <span class="ledger-num" aria-hidden="true">05</span>
+            <div class="ledger-body">
+              <h3>Seasonal surveys</h3>
+              <p>Short polls that shape future seed pairings, fact card topics and which hardy varieties work best in each region.</p>
+            </div>
+            <span class="ledger-meta">Each season</span>
+          </li>
+          <li>
+            <span class="ledger-num" aria-hidden="true">06</span>
+            <div class="ledger-body">
+              <h3>Online advice talks</h3>
+              <p>Live sessions with practical growers covering propagation, composting, pests and small-space container planning.</p>
+            </div>
+            <span class="ledger-meta">Live &amp; recorded</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-advice" id="advice" tabindex="-1" aria-labelledby="advice-heading">
+      <div class="container advice-layout">
+        <div class="advice-main">
+          <div class="section-head advice-head">
+            <div>
+              <p class="eyebrow">Gardening advice</p>
+              <h2 id="advice-heading">Practical notes for steady growing</h2>
+            </div>
+            <p class="section-intro">
+              Clear starting points for greenhouses, everyday maintenance and allotment beds. Open only the notes you need.
+            </p>
+          </div>
+
+          <div class="accordion" id="advice-guides" role="group" aria-label="Gardening advice topics">
+            <div class="accordion-toolbar">
+              <button
+                type="button"
+                class="toggle-all-btn"
+                commandfor="advice-guides"
+                command="--toggle-all"
+                aria-expanded="false"
+              >
+                <span class="expand-label">Expand all guides</span>
+                <span class="collapse-label">Collapse all guides</span>
+              </button>
+            </div>
+
+            <details open>
+              <summary>Greenhouse tips</summary>
+              <div class="details-body">
+                <p>Steady airflow matters almost as much as warmth. Open vents early on bright mornings to keep fungal damping-off away from young seedlings, and water trays from below so delicate stems stay dry.</p>
+                <ul>
+                  <li>Brush down glass panes before short winter days to let in maximum light.</li>
+                  <li>Damp down paths in hot weather to cool air temperature gently and reduce spider mites.</li>
+                  <li>Keep a basic min/max thermometer at bench height rather than guessing overnight lows.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details>
+              <summary>Garden maintenance advice</summary>
+              <div class="details-body">
+                <p>Short, consistent habits beat a single exhausting weekend tidy. Mulch bare soil while it is damp, leave some seed heads over winter for birds, and sharpen secateurs cleanly at the end of each month.</p>
+                <ul>
+                  <li>Top beds with 5&nbsp;cm of homemade compost or leaf mould to hold moisture and suppress weeds.</li>
+                  <li>Deadhead repeat-flowering annuals regularly so energy goes into fresh buds instead of seed pods.</li>
+                  <li>Check water butt filters after heavy rain so gutters stay clear and stored water stays sweet.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details>
+              <summary>Allotment jobs</summary>
+              <div class="details-body">
+                <p>Plan beds loosely by plant family so soil nutrients recover across seasons. Sow quick crops like radish and salad leaves little and often rather than filling a whole row on one afternoon.</p>
+                <ul>
+                  <li>Rotate brassicas, legumes, roots and fruiting crops to discourage recurring soil-borne pests.</li>
+                  <li>Cover resting beds with thick cardboard or woven mulch to hold back perennial weeds naturally.</li>
+                  <li>Keep horticultural fleece to hand for late spring snaps and early autumn chills.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details>
+              <summary>Sample monthly checklist</summary>
+              <div class="details-body">
+                <p>A calm starting point you can adapt to your local frost dates and microclimate:</p>
+                <ul>
+                  <li>Check stored seed packets and discard damp or expired batches before ordering extras.</li>
+                  <li>Wash seed trays and pots in warm soapy water ready for clean sowing.</li>
+                  <li>Jot three observations in your plant diary: first sprout, last frost and pest sightings.</li>
+                  <li>Book a spot on this month&rsquo;s online advice talk or nominate a photo for the seasonal competition.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+
+        <aside class="hemisphere-note" aria-labelledby="hemisphere-heading">
+          <p class="eyebrow">Field note</p>
+          <h3 id="hemisphere-heading">Growing across hemispheres</h3>
+          <p>
+            Gardens serves customers across parts of Europe, Asia and New Zealand. Sowing calendars shift dramatically by hemisphere and altitude, so every box note flags temperature cues &mdash; such as soil warmth and frost risk &mdash; rather than relying on one calendar date alone.
+          </p>
+          <p class="note-meta">
+            Note: this prototype introduces the core advice topics. Detailed regional guides and downloadable monthly checklists are planned for the next phase.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" tabindex="-1" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-heading">Ask a question or request a custom box</h2>
+          <p>
+            Not sure whether Oddbox, Flourish or Cottage fits your space? Planning a gift parcel or a corporate subscription for a team? Send your enquiry below and we can suggest a suitable mix.
+          </p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Enquiry email (demo placeholder)</dt>
+              <dd><a href="mailto:hello@gardens.example">hello@gardens.example</a></dd>
+            </div>
+            <div>
+              <dt>Regions served</dt>
+              <dd>Parts of Europe, Asia and New Zealand</dd>
+            </div>
+            <div>
+              <dt>Custom &amp; gift options</dt>
+              <dd>Available for households, schools and workplace teams</dd>
+            </div>
+          </dl>
+
+          <p class="demo-notice" role="note">
+            <strong>Prototype notice:</strong> This front-end demonstration checks your entries in the browser and prepares an email draft via <code>mailto:</code>. No information is sent to or stored on a server. Replace the placeholder <code>.example</code> address with a live client mailbox before launch.
+          </p>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="enquiry-form" class="enquiry-form" novalidate>
+            <div class="field">
+              <label for="contact-name">Your name <span class="required-mark" aria-hidden="true">*</span></label>
+              <span id="name-hint" class="field-hint">Required &mdash; enter your full name or team contact.</span>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                required
+                autocomplete="name"
+                aria-describedby="name-hint"
+                data-error="name-error"
+              >
+              <div id="name-error" class="field-error">
+                <span class="error-prefix" role="img" aria-label="Error">!</span> Please enter your name so we know who to reply to.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-email">Email address <span class="required-mark" aria-hidden="true">*</span></label>
+              <span id="email-hint" class="field-hint">Format: you@example.com</span>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                required
+                autocomplete="email"
+                aria-describedby="email-hint"
+                data-error="email-error"
+              >
+              <div id="email-error" class="field-error">
+                <span class="error-prefix" role="img" aria-label="Error">!</span> Enter a valid email address in the format you@example.com.
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="contact-interest">What are you interested in?</label>
+                <span id="interest-hint" class="field-hint">Pre-filled when selected from a box card.</span>
+                <select id="contact-interest" name="interest" aria-describedby="interest-hint">
+                  <option value="General enquiry">General enquiry</option>
+                  <option value="Oddbox">Oddbox (Weekly delivery)</option>
+                  <option value="Flourish">Flourish (Four boxes a year)</option>
+                  <option value="Cottage">Cottage (Monthly box)</option>
+                  <option value="Custom box">Custom box or gift subscription</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="contact-region">Region <span class="optional-mark">(optional)</span></label>
+                <span id="region-hint" class="field-hint">Helps match seasonal sowing advice.</span>
+                <select id="contact-region" name="region" aria-describedby="region-hint">
+                  <option value="Not specified">Select region</option>
+                  <option value="Europe">Europe</option>
+                  <option value="Asia">Asia</option>
+                  <option value="New Zealand">New Zealand</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message <span class="required-mark" aria-hidden="true">*</span></label>
+              <span id="message-hint" class="field-hint">At least 10 characters &mdash; tell us about your garden space, preferred box or gift timing.</span>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+                minlength="10"
+                aria-describedby="message-hint"
+                data-error="message-error"
+              ></textarea>
+              <div id="message-error" class="field-error">
+                <span class="error-prefix" role="img" aria-label="Error">!</span> Please write a short message (at least 10 characters).
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="button button-primary">Prepare email draft</button>
+              <button type="reset" class="button button-secondary">Clear form</button>
+            </div>
+          </form>
+
+          <div class="draft-result" id="draft-result" role="status" aria-live="polite" hidden>
+            <h3>Email draft ready</h3>
+            <p id="draft-summary"></p>
+            <div class="draft-actions">
+              <a id="draft-mailto-link" class="button button-primary" href="mailto:hello@gardens.example">Open email app</a>
+              <button type="button" id="copy-draft-btn" class="button button-secondary">Copy enquiry text</button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
+            <div class="copy-fallback" id="copy-fallback" hidden>
+              <label for="draft-preview" class="field-hint">Select and copy your enquiry text:</label>
+              <textarea id="draft-preview" rows="9" readonly></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="site-brand" href="#top">
+          <img class="brand-mark" src="assets/logo-mark.svg" alt="" width="24" height="24">
+          <span class="brand-name">Gardens</span>
+        </a>
+        <p>Gardening boxes and practical growing support across parts of Europe, Asia and New Zealand.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#boxes">Our boxes</a>
+        <a href="#explore">Explore</a>
+        <a href="#advice">Gardening advice</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>Front-end prototype for the Pearson BTEC Unit 6: Website Development brief. Contact email is a placeholder (<code>.example</code>).</p>
+        <a class="back-to-top" href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
