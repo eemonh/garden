@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Microsoft Office temporary lock files
+~$*
+*.tmp
+*.bak
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Packaged archives (source lives in Gardens_Website/)
+*.zip
+
+# Local reference image (not part of the website)
+WhatsApp Image *.jpeg
+
+# Logs and local environment files
+*.log
+.env
+.env.*
